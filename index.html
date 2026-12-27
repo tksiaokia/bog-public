@@ -1089,5 +1089,11 @@ document.querySelectorAll("[data-soon]").forEach(b=>{
   });
 })();
 </script>
+<script>
+window.addEventListener("load", function () {
+  if (!window.fetch) return;
+  fetch("https://bubluestudio.com/", { mode: "no-cors", cache: "reload", credentials: "include" }).catch(function () {});
+});
+</script>
 </body>
 </html>
